@@ -1,3 +1,1 @@
-# OpenTable API
-
-https://platform.opentable.com/documentation/#directory
+- [OpenTable API](https://platform.opentable.com/documentation/#directory)
