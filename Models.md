@@ -12,15 +12,15 @@ list: Restuarant[]
 
 # Restuarant
 
-address: string
+address: String
 
-postal code: string
+postal code: String
 
-image: url
+image: String
 
-ranking: number
+ranking: Number
 
-marked: boolean
+marked: Boolean
 
 
 
