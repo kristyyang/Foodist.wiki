@@ -1,12 +1,12 @@
 # User
 
-avatar: url
+avatar: String
 
-name: string
+name: String
 
-email: string
+email: String
 
-password: string
+password: String
 
 list: Restuarant[]
 
