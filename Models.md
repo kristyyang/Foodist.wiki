@@ -1,5 +1,7 @@
 # User
 
+avatar: url
+
 name: string
 
 email: string
