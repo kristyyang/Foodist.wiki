@@ -1,0 +1,1 @@
+https://platform.opentable.com/documentation/#directory
