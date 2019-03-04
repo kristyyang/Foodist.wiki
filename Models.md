@@ -1,0 +1,22 @@
+# User
+
+name: string
+
+email: string
+
+list: Restuarant[]
+
+# Restuarant
+
+address: string
+
+postal code: string
+
+image: url
+
+ranking: number
+
+marked: boolean
+
+
+
