@@ -12,15 +12,8 @@ list: Restuarant[]
 
 # Restuarant
 
-address: String
+zomato_id: String
 
-postal code: String
+rating: Number
 
-image: String
-
-ranking: Number
-
-marked: Boolean
-
-
-
+reviews: String[]
