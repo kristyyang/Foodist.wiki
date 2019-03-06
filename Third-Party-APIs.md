@@ -1,1 +1,1 @@
-- [OpenTable API](https://platform.opentable.com/documentation/#directory)
+- [Zomato API](https://developers.zomato.com/api)
