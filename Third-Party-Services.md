@@ -1,1 +1,1 @@
-- [Zomato API](https://developers.zomato.com/api)
+- [Zomato API](https://developers.zomato.com/documentation)
