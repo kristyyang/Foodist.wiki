@@ -12,7 +12,7 @@ list: Restuarant[]
 
 # Restuarant
 
-zomato_id: String
+resId: String
 
 rating: Number
 
