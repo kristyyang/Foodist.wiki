@@ -18,9 +18,9 @@ name: String
 
 address: String
 
-lon: Number
+longitude: Number
 
-lat: Number
+latitude: Number
 
 rating: Number
 
