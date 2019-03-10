@@ -14,6 +14,14 @@ list: Restuarant[]
 
 resId: String
 
+name: String
+
+address: String
+
+lon: Number
+
+lat: Number
+
 rating: Number
 
 reviews: String[]
