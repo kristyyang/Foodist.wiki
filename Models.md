@@ -6,7 +6,7 @@ email: String
 
 password: String
 
-list: Restuarant[]
+list:[resId]
 
 # Restuarant
 
@@ -20,6 +20,12 @@ longitude: Number
 
 latitude: Number
 
+# Review
+
+resId: String
+
+userId: ObjectId
+
 rating: Number
 
-reviews: String[]
+comment: String
