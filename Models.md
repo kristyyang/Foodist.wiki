@@ -20,6 +20,8 @@ longitude: Number
 
 latitude: Number
 
+imageUrl: String
+
 # Review
 
 resId: String
